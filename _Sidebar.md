@@ -9,7 +9,7 @@
 ---------------------------------------
 
 ### 그라운드 룰
-[Git Commit, PR, Merge]()
+[Git Commit, PR, Merge](https://github.com/YAPP-Github/20th-iOS-Team-1-FE/wiki/%5B프로젝트-초기-설정%5D-깃-전략)
 [Git Issue 발행하기]()
 
 ---------------------------------------
